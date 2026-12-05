@@ -101,4 +101,11 @@ World 1 contains levels 1-10; completing level 10 unlocks World 2 level 11.
 The game automatically chooses the correct world content and gradually raises
 platform and enemy pressure as the campaign level increases. Save files from
 the former Easy and Normal campaigns are migrated into the unified progression.
+<<<<<<< HEAD
+=======
 
+
+## Native C++ edition
+>>>>>>> 058beb9 (- Added native C++17 game implementation)
+
+A separate C++17 implementation is available in `cpp/`. It contains the platformer gameplay core, procedural 20-level campaign, two-world progression, enemies, combat, collectibles, checkpoints, save system, and an SFML graphical frontend that reuses the existing image assets. See [`cpp/README.md`](cpp/README.md) for build instructions and the current porting scope. The original Python/Pygame game remains available and unchanged.

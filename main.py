@@ -9,7 +9,7 @@ os.chdir(paths.BASE_DIR)
 setup_logging()
 paths.migrate_legacy_data()
 
-from src.game import Game  # noqa: E402  (must come after chdir/logging setup)
+from src.game import Game
 
 log = logging.getLogger("veggiequest.main")
 
